@@ -1758,11 +1758,10 @@
    }
   }
  ],
- "updated": "2026-12-09 21:14（北京时间）",
+ "updated": "2026-12-09 22:01（北京时间）",
  "last_snapshot": "2026-12-09 20:09",
  "hourly": {
   "cols": [
-   "2026-12-08T22:04",
    "2026-12-08T23:07",
    "2026-12-09T00:06",
    "2026-12-09T01:03",
@@ -1785,7 +1784,8 @@
    "2026-12-09T18:02",
    "2026-12-09T19:02",
    "2026-12-09T20:06",
-   "2026-12-09T21:08"
+   "2026-12-09T21:08",
+   "2026-12-09T22:01"
   ],
   "sellers": [
    {
@@ -1793,7 +1793,6 @@
     "seller": "All for Gamers",
     "shop_url": "https://plati.market/seller/all-for-gamers/316903/",
     "vals": [
-     11,
      11,
      5,
      15,
@@ -1816,7 +1815,8 @@
      19,
      11,
      14,
-     11
+     11,
+     5
     ],
     "fvals": [
      1,
@@ -2759,18 +2759,18 @@
      19,
      11,
      14,
-     11
+     11,
+     5
     ],
-    "total24": 194,
-    "covered_min": 1441,
-    "cum": 337689
+    "total24": 188,
+    "covered_min": 1437,
+    "cum": 337694
    },
    {
     "region": "TR",
     "seller": "King of Rome",
     "shop_url": "https://plati.market/seller/king-of-rome/1288852/",
     "vals": [
-     4,
      5,
      7,
      6,
@@ -2793,7 +2793,8 @@
      0,
      1,
      3,
-     1
+     1,
+     5
     ],
     "fvals": [
      0,
@@ -3736,11 +3737,12 @@
      0,
      1,
      3,
-     1
+     1,
+     5
     ],
-    "total24": 179,
-    "covered_min": 1441,
-    "cum": 48266
+    "total24": 180,
+    "covered_min": 1437,
+    "cum": 48271
    },
    {
     "region": "TR",
@@ -4713,11 +4715,12 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "total24": null,
     "covered_min": 0,
-    "cum": 28514
+    "cum": 28517
    },
    {
     "region": "TR",
@@ -5690,11 +5693,12 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "total24": null,
     "covered_min": 0,
-    "cum": 27425
+    "cum": 27426
    },
    {
     "region": "TR",
@@ -6667,6 +6671,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "total24": null,
@@ -6678,7 +6683,6 @@
     "seller": "Nomorefarm",
     "shop_url": "https://plati.market/seller/nomorefarm/1079090/",
     "vals": [
-     13,
      4,
      3,
      8,
@@ -6701,7 +6705,8 @@
      4,
      7,
      1,
-     3
+     3,
+     4
     ],
     "fvals": [
      0,
@@ -7644,18 +7649,18 @@
      4,
      7,
      1,
-     3
+     3,
+     4
     ],
-    "total24": 155,
-    "covered_min": 1441,
-    "cum": 24392
+    "total24": 146,
+    "covered_min": 1437,
+    "cum": 24396
    },
    {
     "region": "TR",
     "seller": "forYou97",
     "shop_url": "https://plati.market/seller/foryou97/325919/",
     "vals": [
-     null,
      null,
      null,
      null,
@@ -7678,6 +7683,7 @@
      0,
      0,
      2,
+     0,
      0
     ],
     "fvals": [
@@ -8621,10 +8627,11 @@
      0,
      0,
      2,
+     0,
      0
     ],
     "total24": 5,
-    "covered_min": 1082,
+    "covered_min": 1135,
     "cum": 19330
    },
    {
@@ -9598,10 +9605,11 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "total24": 0,
-    "covered_min": 1441,
+    "covered_min": 1437,
     "cum": 14017
    },
    {
@@ -9609,7 +9617,6 @@
     "seller": "nbshop",
     "shop_url": "https://plati.market/seller/nbshop/1033953/",
     "vals": [
-     8,
      6,
      2,
      10,
@@ -9632,7 +9639,8 @@
      7,
      4,
      0,
-     6
+     6,
+     3
     ],
     "fvals": [
      1,
@@ -10575,11 +10583,12 @@
      7,
      4,
      0,
-     6
+     6,
+     3
     ],
-    "total24": 118,
-    "covered_min": 1441,
-    "cum": 16135
+    "total24": 113,
+    "covered_min": 1437,
+    "cum": 16138
    },
    {
     "region": "TR",
@@ -10587,7 +10596,6 @@
     "shop_url": "https://plati.market/seller/turkey-cards/1123864/",
     "vals": [
      0,
-     0,
      1,
      1,
      0,
@@ -10604,6 +10612,7 @@
      0,
      0,
      1,
+     0,
      0,
      0,
      0,
@@ -11552,10 +11561,11 @@
      0,
      0,
      0,
+     0,
      0
     ],
     "total24": 3,
-    "covered_min": 1441,
+    "covered_min": 1437,
     "cum": 10323
    },
    {
@@ -11563,7 +11573,6 @@
     "seller": "x-sale",
     "shop_url": "https://plati.market/seller/x-sale/97839/",
     "vals": [
-     19,
      20,
      12,
      10,
@@ -11586,7 +11595,8 @@
      23,
      11,
      18,
-     15
+     15,
+     12
     ],
     "fvals": [
      0,
@@ -12529,11 +12539,12 @@
      23,
      11,
      18,
-     15
+     15,
+     12
     ],
-    "total24": 319,
-    "covered_min": 1441,
-    "cum": 502625
+    "total24": 312,
+    "covered_min": 1437,
+    "cum": 502637
    },
    {
     "region": "US",
@@ -13506,6 +13517,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "total24": null,
@@ -14339,6 +14351,7 @@
      0,
      0,
      1,
+     null,
      null,
      null,
      null,
@@ -15460,6 +15473,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "total24": null,
@@ -16148,6 +16162,7 @@
      0,
      0,
      0,
+     null,
      null,
      null,
      null,
@@ -17414,6 +17429,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "total24": null,
@@ -17425,7 +17441,6 @@
     "seller": "VIA.GAMES",
     "shop_url": "https://plati.market/seller/via-games/808751/",
     "vals": [
-     0,
      0,
      1,
      1,
@@ -17447,6 +17462,7 @@
      1,
      1,
      1,
+     0,
      0,
      0
     ],
@@ -18391,10 +18407,11 @@
      1,
      1,
      0,
+     0,
      0
     ],
     "total24": 11,
-    "covered_min": 1441,
+    "covered_min": 1437,
     "cum": 13410
    },
    {
@@ -19228,6 +19245,7 @@
      1,
      0,
      0,
+     null,
      null,
      null,
      null,
@@ -20345,6 +20363,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "total24": null,
@@ -20356,7 +20375,6 @@
     "seller": "Donatella",
     "shop_url": "https://plati.market/seller/donatella/1419853/",
     "vals": [
-     null,
      null,
      2,
      2,
@@ -20379,7 +20397,8 @@
      10,
      3,
      5,
-     8
+     8,
+     7
     ],
     "fvals": [
      0,
@@ -21322,17 +21341,17 @@
      10,
      3,
      5,
-     8
+     8,
+     7
     ],
-    "total24": 57,
-    "covered_min": 1197,
-    "cum": 16410
+    "total24": 64,
+    "covered_min": 1250,
+    "cum": 16417
    }
   ],
   "first_ts": "2026-10-28T22:19",
-  "last_ts": "2026-12-09T21:08",
+  "last_ts": "2026-12-09T22:01",
   "prev": [
-   "2026-12-08T21:07",
    "2026-12-08T22:04",
    "2026-12-08T23:07",
    "2026-12-09T00:06",
@@ -21355,7 +21374,8 @@
    "2026-12-09T17:08",
    "2026-12-09T18:02",
    "2026-12-09T19:02",
-   "2026-12-09T20:06"
+   "2026-12-09T20:06",
+   "2026-12-09T21:08"
   ],
   "fts": [
    "2026-10-28T22:21",
@@ -22298,7 +22318,8 @@
    "2026-12-09T18:02",
    "2026-12-09T19:02",
    "2026-12-09T20:06",
-   "2026-12-09T21:08"
+   "2026-12-09T21:08",
+   "2026-12-09T22:01"
   ],
   "fprev": [
    "2026-10-28T22:19",
@@ -23241,7 +23262,8 @@
    "2026-12-09T17:08",
    "2026-12-09T18:02",
    "2026-12-09T19:02",
-   "2026-12-09T20:06"
+   "2026-12-09T20:06",
+   "2026-12-09T21:08"
   ]
  },
  "funpay": {
