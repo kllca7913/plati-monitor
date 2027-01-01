@@ -24,7 +24,7 @@ def reviews_page(uid,cont=''):
     total=int(re.sub(r'\D','',m.group(1))) if m and re.sub(r'\D','',m.group(1)) else (0 if not revs else None)
     c=re.search(r'name="continue" value="([^"]*)"',t)
     return total,revs,(c.group(1) if c else None)
-def is_apple(detail): return detail.split(',')[0].strip()==APPLE
+def is_apple(detail): return detail.split(',')[0].strip() in (APPLE, 'App Store')
 def lot_sellers():
     """Parse the Gift Cards lot page -> {uid:{name,rev,try,usd,all}} (offers per currency filter)."""
     h=curl([LOT_URL],timeout=90)

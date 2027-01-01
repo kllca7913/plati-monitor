@@ -29,6 +29,12 @@ def main():
     for s in sellers:
         uid=str(s['uid']); p=prev.get(uid)
         first=reviews_page(uid)
+        # Never replace an established seller's baseline with an invalid or empty response.
+        if first is not None and first[0] is not None and p and int(p['total_reviews']) > 0:
+            if first[0] == 0 or (first[0] > int(p['total_reviews']) and not first[1]):
+                first = None
+        if first is not None and first[1] and not any(r[1] for r in first[1]):
+            first = None
         if first is None or first[0] is None: failed+=1; lines.append(f"{s['name']}: 抓取失败（本次跳过）"); continue
         total,revs,cont=first; status='base'; new=None; cum=0
         if p:
